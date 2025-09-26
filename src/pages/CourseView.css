@@ -1,0 +1,216 @@
+/* -------------------------
+   Global Container
+------------------------- */
+.cv-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 24px;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #0f172a;
+}
+
+/* -------------------------
+   Course Header Card
+------------------------- */
+.cv-header-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(20, 24, 38, 0.08);
+  padding: 28px;
+  margin-bottom: 40px;
+}
+
+.cv-thumbnail {
+  width: 320px;
+  height: 200px;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cv-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.cv-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.cv-description {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.cv-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.cv-price {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 10px;
+}
+
+.cv-price.free {
+  background: rgba(16, 185, 129, 0.12);
+  color: #047857;
+}
+
+.cv-price.paid {
+  background: rgba(139, 92, 246, 0.12);
+  color: #6d28d9;
+}
+
+/* -------------------------
+   Lessons Section
+------------------------- */
+.cv-lessons {
+  margin-top: 40px;
+}
+
+.cv-lessons h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cv-lessons ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cv-lesson-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(20, 24, 38, 0.05);
+  padding: 18px;
+  transition: transform 0.2s ease;
+}
+
+.cv-lesson-card:hover {
+  transform: translateY(-4px);
+}
+
+.cv-lesson-card h4 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.cv-video {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  pointer-events: auto;
+}
+
+/* -------------------------
+   Buttons
+------------------------- */
+.btn-primary {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #7c3aed, #f472b6);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.25);
+}
+
+.btn-outline {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+  transition: background 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(15, 23, 42, 0.05);
+}
+
+/* -------------------------
+   Course List Page
+------------------------- */
+.course-list {
+  padding: 30px 0;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.course-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+}
+
+.open-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.open-btn.active {
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.open-btn.active:hover {
+  background-color: #1d4ed8;
+}
+
+.open-btn.locked {
+  background-color: #9ca3af;
+  color: white;
+  cursor: not-allowed;
+}
+
+/* -------------------------
+   Misc
+------------------------- */
+.loading-text {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 16px;
+  color: #6b7280;
+}
